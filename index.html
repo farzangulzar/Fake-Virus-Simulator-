@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTEM ERROR - CRITICAL FAILURE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Initial fake system error screen -->
+    <div id="boot-screen" class="screen">
+        <div class="boot-text">
+            <p>BOOTING SYSTEM...</p>
+            <p class="loading">████████████████████</p>
+            <p class="error">ERROR: 0x0000007E SYSTEM_THREAD_EXCEPTION_NOT_HANDLED</p>
+            <p class="warning">WARNING: CRITICAL SYSTEM FILES CORRUPTED</p>
+        </div>
+    </div>
+
+    <!-- Fake BSOD screen -->
+    <div id="bsod-screen" class="screen hidden">
+        <div class="bsod-content">
+            <h1>:(</h1>
+            <h2>Your PC ran into a problem and needs to restart.</h2>
+            <p>We're just collecting some error info, and then we'll restart for you.</p>
+            <p class="percentage">0% complete</p>
+            <div class="qr-code">QR CODE: FAKE_ERROR_404</div>
+            <p class="stop-code">Stop code: CRITICAL_PROCESS_DIED</p>
+        </div>
+    </div>
+
+    <!-- Fake virus warning screen -->
+    <div id="virus-screen" class="screen hidden">
+        <div class="virus-warning">
+            <h1>🚨 VIRUS DETECTED 🚨</h1>
+            <h2>YOUR SYSTEM HAS BEEN COMPROMISED</h2>
+            <div class="scan-animation">
+                <p>Scanning system files...</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+            <div class="threat-list">
+                <p>Threats found:</p>
+                <ul id="threat-items">
+                    <li>Trojan.Win32.Generic!BT</li>
+                    <li>Ransomware.CryptoLocker.A</li>
+                    <li>Backdoor.PoisonIvy</li>
+                </ul>
+            </div>
+            <div class="countdown">
+                <p>System will be encrypted in: <span id="countdown">30</span> seconds</p>
+            </div>
+            <button class="panic-button" onclick="showDataWipe()">EMERGENCY WIPE</button>
+        </div>
+    </div>
+
+    <!-- Fake data wipe screen -->
+    <div id="wipe-screen" class="screen hidden">
+        <div class="wipe-content">
+            <h1>🔥 DATA WIPE IN PROGRESS 🔥</h1>
+            <div class="file-list">
+                <p>Deleting files:</p>
+                <div id="file-names"></div>
+            </div>
+            <div class="wipe-progress">
+                <p>Progress: <span id="wipe-percentage">0%</span></p>
+                <div class="wipe-bar">
+                    <div class="wipe-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fake system crash -->
+    <div id="crash-screen" class="screen hidden">
+        <div class="crash-content">
+            <h1>FATAL SYSTEM ERROR</h1>
+            <div class="matrix-rain" id="matrix"></div>
+            <p class="crash-message">SYSTEM CRASH IMMINENT</p>
+            <p class="reboot-countdown">Rebooting in: <span id="reboot-timer">10</span></p>
+        </div>
+    </div>
+
+    <!-- Glitch overlay -->
+    <div class="glitch-overlay"></div>
+    
+    <!-- Audio elements -->
+    <audio id="beep-sound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSuBzvLZiTYIG2m98OScTgwOUarm7blmFgU7k9n1unEiBC13yO/eizEIHWq+8+OWT" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
